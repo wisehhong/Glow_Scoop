@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Glow Scoop</title>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <div id="game"></div>
+      <div id="hud" class="hud">
+        <div class="top-row">
+          <div class="meter">
+            <span>Energy</span>
+            <i id="energyFill"></i>
+          </div>
+          <div class="meter danger">
+            <span>Danger</span>
+            <i id="dangerFill"></i>
+          </div>
+          <div class="readout">
+            <b id="scoreText">0</b>
+            <small id="depthText">0 m</small>
+          </div>
+        </div>
+        <div class="status-row">
+          <span id="biomeText">Midnight Zone</span>
+          <span id="runText">Glow to lure prey</span>
+        </div>
+      </div>
+      <div id="menu" class="menu">
+        <div class="panel">
+          <p class="eyebrow">Glow Scoop</p>
+          <h1 id="menuTitle">Midnight Zone</h1>
+          <p id="menuBody">Glow to lure snacks. Hide before the deep notices.</p>
+          <div id="upgradeGrid" class="upgrade-grid"></div>
+          <button id="startButton" class="primary">Start Run</button>
+        </div>
+      </div>
+      <div class="mobile-controls">
+        <button id="glowButton" aria-label="Toggle glow">Glow</button>
+        <button id="dashButton" aria-label="Dash">Dash</button>
+      </div>
+    </div>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "glow-scoop",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "py -3 -m http.server 5173 --bind 127.0.0.1",
+    "build": "node -c src/main.js",
+    "preview": "py -3 -m http.server 5173 --bind 127.0.0.1"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

@@ -1,0 +1,19 @@
+# Runtime logs
+*.log
+server.*.log
+
+# Dependencies and build outputs
+node_modules/
+dist/
+build/
+coverage/
+
+# Local editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local environment files
+.env
+.env.*
